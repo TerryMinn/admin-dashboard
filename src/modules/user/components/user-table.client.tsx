@@ -33,7 +33,7 @@ export function UserTable() {
   const [searchValue, setSearchValue] = useState(searchParams.get("q") ?? "");
 
   const table = useReactTable({
-    data: data?.data ?? [],
+    data: (data?.data ?? []) as any,
     columns,
     getCoreRowModel: getCoreRowModel(),
     manualPagination: true,

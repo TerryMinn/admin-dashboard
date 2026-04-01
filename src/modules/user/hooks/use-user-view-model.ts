@@ -43,8 +43,8 @@ export const useCreateUserMutation = (onSuccess?: () => void) => {
       name: "",
       email: "",
       phone: "",
-      role: "user",
-      status: "active",
+      role: "user" as const,
+      status: "active" as const,
     },
   });
 

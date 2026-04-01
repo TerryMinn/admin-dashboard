@@ -20,8 +20,8 @@ export const CreateUserSchema = z.object({
   name: z.string().min(1, "Name is required"),
   email: z.string().email("Invalid email address"),
   phone: z.string().optional(),
-  role: z.enum(["admin", "user", "moderator"]).default("user"),
-  status: z.enum(["active", "inactive", "suspended"]).default("active"),
+  role: z.enum(["admin", "user", "moderator"]),
+  status: z.enum(["active", "inactive", "suspended"]),
 });
 
 export type CreateUserInput = z.infer<typeof CreateUserSchema>;
